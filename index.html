@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Batch File Renamer – Free Demo (Preview only)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Batch File Renamer <span class="tag">FREE DEMO</span></h1>
+  <a class="buy" id="buyTop" href="#" target="_blank" rel="noopener">Buy the full version</a>
+</header>
+<div class="banner"><b>Preview only.</b> This demo shows what your files <i>would</i> be renamed to. It never changes files on your disk. Files are read by your browser only and never uploaded.</div>
+
+<main>
+  <section class="rules">
+    <div class="row">
+      <label class="btn">Choose files<input type="file" id="files" multiple hidden></label>
+      <label class="btn">Choose folder<input type="file" id="folder" webkitdirectory multiple hidden></label>
+      <button id="sample" class="ghost">Load sample names</button>
+    </div>
+    <p class="hint" id="loaded">No files loaded.</p>
+
+    <h2>Rules <small>(applied top to bottom)</small></h2>
+    <fieldset><legend>1. Find &amp; replace</legend>
+      <div class="row"><input id="find" placeholder="Find"><input id="repl" placeholder="Replace with"></div>
+      <label class="chk"><input type="checkbox" id="fcase"> Match case</label>
+      <label class="chk"><input type="checkbox" id="fregex"> Regular expression</label>
+    </fieldset>
+    <fieldset><legend>2. Case</legend>
+      <select id="case">
+        <option value="none">Leave as is</option><option value="lower">lowercase</option>
+        <option value="upper">UPPERCASE</option><option value="title">Title Case</option>
+        <option value="kebab">kebab-case</option><option value="snake">snake_case</option>
+      </select>
+    </fieldset>
+    <fieldset><legend>3. Numbering</legend>
+      <div class="row">
+        <select id="numMode"><option value="none">Off</option><option value="suffix">Add at end of name</option><option value="prefix">Add at start of name</option></select>
+        <label>Start <input type="number" id="numStart" value="1" min="0"></label>
+        <label>Step <input type="number" id="numStep" value="1" min="1"></label>
+        <label>Digits <input type="number" id="numPad" value="3" min="1" max="8"></label>
+      </div>
+      <label>Separator <input id="numSep" value="_" size="3"></label>
+    </fieldset>
+    <fieldset><legend>4. Prefix / suffix</legend>
+      <div class="row"><input id="prefix" placeholder="Prefix"><input id="suffix" placeholder="Suffix (before extension)"></div>
+    </fieldset>
+    <fieldset><legend>Extension</legend>
+      <label class="chk"><input type="checkbox" id="keepExt" checked> Keep original extension (rules apply to the name only)</label>
+    </fieldset>
+  </section>
+
+  <section class="preview">
+    <div class="row between">
+      <h2>Preview <small id="stats"></small></h2>
+      <div class="row">
+        <button class="locked" data-feature="Saved rules">🔒 Saved rules</button>
+        <button class="locked primary" data-feature="Apply renames">🔒 Apply renames</button>
+      </div>
+    </div>
+    <div id="summary" class="warn" hidden></div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>#</th><th>Old name</th><th></th><th>New name</th><th>Status</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<div class="modal" id="modal" hidden>
+  <div class="box">
+    <h3 id="mTitle"></h3>
+    <p id="mText"></p>
+    <a class="buy" id="buyModal" href="#" target="_blank" rel="noopener">Buy the full version</a>
+    <button id="mClose" class="ghost">Keep using the preview</button>
+  </div>
+</div>
+
+<footer>Free demo: preview only. Applying renames and saved rules are in the full version.</footer>
+<script src="app.js"></script>
+</body>
+</html>
