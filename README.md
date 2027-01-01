@@ -2,7 +2,7 @@
 
 Browser-based batch renamer preview. Static HTML/CSS/JS, no backend, works on GitHub Pages. Files are never uploaded or read; only their names are used.
 
-**[Buy the full version](https://tpt12.gumroad.com/l/batch-file-renamer)** <!-- placeholder: fill in when the listing exists; also BUY_URL in app.js -->
+**[Buy the full version](https://tpt12.gumroad.com/l/batch-file-renamer)**
 
 ## What the demo does
 - Choose files or a whole folder (or load sample names)

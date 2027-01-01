@@ -1,5 +1,5 @@
 (function () {
-  var BUY_URL = "https://tpt12.gumroad.com/l/YOURNAME"; // placeholder: fill in once the Gumroad listing exists
+  var BUY_URL = "https://tpt12.gumroad.com/l/batch-file-renamer";
   var $ = function (id) { return document.getElementById(id); };
   var files = []; // {dir, name}
   var INVALID = /[<>:"\/\\|?*\x00-\x1f]/;
